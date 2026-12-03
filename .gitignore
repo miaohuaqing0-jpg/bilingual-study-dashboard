@@ -1,0 +1,12 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.idea/
+.vscode/
+node_modules/
+
+# 临时文件
+*.tmp
+*.crdownload

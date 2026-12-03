@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="title">学习活动看板 · 학습 활동 대시보드</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <div>
+        <h1 data-i18n="title">学习活动看板 · 학습 활동 대시보드</h1>
+        <p class="subtitle" data-i18n="subtitle">本周学习数据一览 · 이번 주 학습 데이터 요약</p>
+      </div>
+    </div>
+    <div class="lang-switch">
+      <button id="lang-ko" class="lang-btn" type="button">한국어</button>
+      <button id="lang-zh" class="lang-btn active" type="button">中文</button>
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <!-- 统计卡片 -->
+    <section class="cards" aria-label="summary cards">
+      <article class="card">
+        <div class="card-icon">&#10003;</div>
+        <div class="card-body">
+          <span class="card-value" id="card-tasks">24</span>
+          <span class="card-label" data-i18n="card_tasks">完成任务 · 완료한 과제</span>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-icon">&#9201;</div>
+        <div class="card-body">
+          <span class="card-value">18.5<span class="unit" data-i18n="hours">小时 · 시간</span></span>
+          <span class="card-label" data-i18n="card_time">学习时长 · 학습 시간</span>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-icon">&#128293;</div>
+        <div class="card-body">
+          <span class="card-value">12<span class="unit" data-i18n="days">天 · 일</span></span>
+          <span class="card-label" data-i18n="card_streak">连续打卡 · 연속 학습 일수</span>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-icon">&#128736;</div>
+        <div class="card-body">
+          <span class="card-value">6<span class="unit" data-i18n="skills">个 · 개</span></span>
+          <span class="card-label" data-i18n="card_skills">掌握技能 · 익힌 기술</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- 图表区 -->
+    <section class="charts">
+      <article class="panel">
+        <h2 class="panel-title" data-i18n="chart_bar">每日学习时长 · 일일 학습 시간</h2>
+        <div id="bar-chart" class="chart"></div>
+      </article>
+      <article class="panel">
+        <h2 class="panel-title" data-i18n="chart_line">任务完成趋势 · 과제 완료 추세</h2>
+        <div id="line-chart" class="chart"></div>
+      </article>
+      <article class="panel">
+        <h2 class="panel-title" data-i18n="chart_pie">时间分配 · 시간 배분</h2>
+        <div class="pie-wrap">
+          <div id="pie-chart" class="chart pie"></div>
+          <ul id="pie-legend" class="legend"></ul>
+        </div>
+      </article>
+    </section>
+
+    <!-- 最近活动表 -->
+    <section class="panel table-panel">
+      <h2 class="panel-title" data-i18n="recent">最近活动 · 최근 활동</h2>
+      <table class="table">
+        <thead>
+          <tr>
+            <th data-i18n="col_date">日期 · 날짜</th>
+            <th data-i18n="col_activity">活动 · 활동</th>
+            <th data-i18n="col_category">类别 · 분류</th>
+            <th data-i18n="col_duration">时长 · 시간</th>
+            <th data-i18n="col_status">状态 · 상태</th>
+          </tr>
+        </thead>
+        <tbody id="activity-table"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span data-i18n="footer">开源软件课程作业 · 오픈소스 소프트웨어 과제</span>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
